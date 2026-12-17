@@ -1,0 +1,8 @@
+[{
+"relation": ["delegate_permission/common.handle_all_urls"],
+"target": {
+"namespace": "android_app",
+"package_name": "com.anasheedi.noor",
+"sha256_cert_fingerprints": ["06:F6:D3:7F:A0:08:C6:07:A7:B4:47:DF:D7:52:D7:18:4F:AB:56:9C:8A:35:86:BE:E8:FC:A4:7F:AA:C7:CC:60"]
+}
+}]
